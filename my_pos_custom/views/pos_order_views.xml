@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ─── Vue formulaire étendue de pos.order ─── -->
+    <record id="view_pos_order_form_custom" model="ir.ui.view">
+        <field name="name">pos.order.form.custom</field>
+        <field name="model">pos.order</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_pos_form"/>
+        <field name="arch" type="xml">
+
+            <!-- Ajouter le champ note personnalisée après le champ "name" -->
+            <xpath expr="//field[@name='name']" position="after">
+                <field name="custom_note"
+                       string="Note personnalisée"
+                       placeholder="Ajouter une note..."/>
+            </xpath>
+
+        </field>
+    </record>
+
+    <!-- ─── Vue liste étendue de pos.order ─── -->
+    <record id="view_pos_order_tree_custom" model="ir.ui.view">
+        <field name="name">pos.order.tree.custom</field>
+        <field name="model">pos.order</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_order_tree"/>
+        <field name="arch" type="xml">
+
+            <!-- Ajouter la colonne note dans la liste des commandes -->
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="custom_note" string="Note"/>
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+
+    <!-- Exemple 1 : Ajouter un bouton personnalisé dans l'écran produits -->
+    <t t-name="my_pos_custom.CustomButton" owl="1">
+        <button class="custom-btn btn btn-primary">
+            Mon Bouton
+        </button>
+    </t>
+
+    <!-- Exemple 2 : Afficher une note personnalisée sur la ligne de commande -->
+    <t t-name="my_pos_custom.CustomOrderLine" owl="1">
+        <div class="custom-orderline">
+            <span t-esc="props.line.custom_note"/>
+        </div>
+    </t>
+
+</templates>

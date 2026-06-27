@@ -1,0 +1,52 @@
+/* ===== MON POS PERSONNALISÉ ===== */
+
+/* Bouton personnalisé */
+.custom-btn {
+    background-color: #875A7B;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 4px;
+    transition: background-color 0.2s;
+}
+
+.custom-btn:hover {
+    background-color: #6d4562;
+    color: white;
+}
+
+/* Ligne de commande personnalisée */
+.custom-orderline {
+    background-color: #f0f0f0;
+    border-left: 4px solid #875A7B;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #555;
+    margin-top: 2px;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Note personnalisée sur la commande */
+.custom-note-badge {
+    display: inline-block;
+    background-color: #875A7B;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 8px;
+    font-size: 11px;
+    margin-left: 6px;
+}
+
+/* En-tête personnalisé dans le POS */
+.custom-pos-header {
+    background-color: #875A7B;
+    color: white;
+    padding: 6px 12px;
+    font-weight: bold;
+    font-size: 13px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
